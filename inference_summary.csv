@@ -1,0 +1,798 @@
+filename,true_label,predicted_label,confidence,correct
+100_A.PNG,AMD,AMD,0.7711119651794434,True
+101_A.PNG,AMD,AMD,0.8061559200286865,True
+102_A.PNG,AMD,AMD,0.9232112765312195,True
+103_A.PNG,AMD,AMD,0.9544289112091064,True
+104_A.PNG,AMD,AMD,0.9069290161132812,True
+105_A.PNG,AMD,AMD,0.8796853423118591,True
+106_A.PNG,AMD,AMD,0.7393330335617065,True
+107_A.PNG,AMD,Diabetic Retinopathy,0.5222774744033813,False
+108_A.PNG,AMD,Diabetic Retinopathy,0.5367686748504639,False
+109_A.PNG,AMD,AMD,0.8890180587768555,True
+10_A.PNG,AMD,AMD,0.9434300661087036,True
+110_A.PNG,AMD,AMD,0.9608158469200134,True
+111_A.PNG,AMD,AMD,0.8891198635101318,True
+112_A.PNG,AMD,AMD,0.960976243019104,True
+113_A.PNG,AMD,AMD,0.9397121667861938,True
+114_A.PNG,AMD,AMD,0.8916690349578857,True
+115_A.PNG,AMD,AMD,0.9167468547821045,True
+116_A.PNG,AMD,AMD,0.8966690897941589,True
+117_A.PNG,AMD,AMD,0.9303116798400879,True
+118_A.PNG,AMD,AMD,0.8689984083175659,True
+119_A.PNG,AMD,AMD,0.9578582048416138,True
+11_A.PNG,AMD,AMD,0.6477982997894287,True
+120_A.PNG,AMD,AMD,0.7114027142524719,True
+121_A.PNG,AMD,AMD,0.9430423378944397,True
+122_A.PNG,AMD,AMD,0.9203809499740601,True
+123_A.PNG,AMD,Diabetic Retinopathy,0.545040488243103,False
+124_A.PNG,AMD,AMD,0.9411026239395142,True
+125_A.PNG,AMD,AMD,0.5772325992584229,True
+126_A.PNG,AMD,AMD,0.9558510780334473,True
+127_A.PNG,AMD,AMD,0.938136875629425,True
+128_A.PNG,AMD,AMD,0.9322655200958252,True
+129_A.PNG,AMD,AMD,0.9810882210731506,True
+12_A.PNG,AMD,AMD,0.7863330841064453,True
+130_A.PNG,AMD,AMD,0.6961942911148071,True
+131_A.PNG,AMD,Diabetic Retinopathy,0.522491455078125,False
+132_A.PNG,AMD,AMD,0.9344022870063782,True
+133_A.PNG,AMD,AMD,0.9453323483467102,True
+134_A.PNG,AMD,AMD,0.5686705708503723,True
+135_A.PNG,AMD,AMD,0.89452064037323,True
+136_A.PNG,AMD,AMD,0.8637940883636475,True
+137_A.PNG,AMD,AMD,0.7500324845314026,True
+138_A.PNG,AMD,AMD,0.9057162404060364,True
+139_A.PNG,AMD,AMD,0.9430716037750244,True
+13_A.PNG,AMD,AMD,0.8815139532089233,True
+140_A.PNG,AMD,AMD,0.799927830696106,True
+141_A.PNG,AMD,AMD,0.4819244146347046,True
+142_A.PNG,AMD,AMD,0.909619152545929,True
+143_A.PNG,AMD,AMD,0.9517678618431091,True
+144_A.PNG,AMD,AMD,0.9570941925048828,True
+145_A.PNG,AMD,AMD,0.7066543102264404,True
+146_A.PNG,AMD,AMD,0.7271210551261902,True
+147_A.PNG,AMD,Diabetic Retinopathy,0.7066733837127686,False
+148_A.PNG,AMD,AMD,0.9400048851966858,True
+149_A.PNG,AMD,AMD,0.8966274261474609,True
+14_A.PNG,AMD,AMD,0.7750222682952881,True
+150_A.PNG,AMD,AMD,0.746728241443634,True
+151_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9310212135314941,True
+152_D.PNG,Diabetic Retinopathy,Glaucoma,0.4001726508140564,False
+153_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.42611268162727356,True
+154_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.48795562982559204,True
+155_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7071019411087036,True
+156_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.730346143245697,True
+157_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5551722049713135,True
+158_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7414367198944092,True
+159_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9789769053459167,True
+15_A.PNG,AMD,AMD,0.9334280490875244,True
+160_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9775044322013855,True
+161_D.PNG,Diabetic Retinopathy,Normal,0.6345716714859009,False
+162_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9507709741592407,True
+163_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9025027751922607,True
+164_D.PNG,Diabetic Retinopathy,Normal,0.5364794135093689,False
+165_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9610368609428406,True
+166_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8751802444458008,True
+167_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9653693437576294,True
+168_D.PNG,Diabetic Retinopathy,Glaucoma,0.706954300403595,False
+169_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9381506443023682,True
+16_A.PNG,AMD,AMD,0.4860449433326721,True
+170_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7303057909011841,True
+171_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9635295867919922,True
+172_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8935484886169434,True
+173_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9816769361495972,True
+174_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9631216526031494,True
+175_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9244704246520996,True
+176_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8837499618530273,True
+177_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5843060612678528,True
+178_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8275085091590881,True
+179_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9806568622589111,True
+17_A.PNG,AMD,AMD,0.7697965502738953,True
+180_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9707676768302917,True
+181_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5686320066452026,True
+182_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9871628880500793,True
+183_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9704831838607788,True
+184_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9643548727035522,True
+185_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7349811792373657,True
+186_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9776443243026733,True
+187_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9729303121566772,True
+188_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9801085591316223,True
+189_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9541981220245361,True
+18_A.PNG,AMD,AMD,0.5570005178451538,True
+190_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9863755702972412,True
+191_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6114886403083801,True
+192_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7901429533958435,True
+193_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9563491344451904,True
+194_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9361859560012817,True
+195_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9889945387840271,True
+196_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9387767314910889,True
+197_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7846966981887817,True
+198_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9767811894416809,True
+199_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9563658833503723,True
+19_A.PNG,AMD,AMD,0.888278603553772,True
+1_A.PNG,AMD,AMD,0.8647082448005676,True
+200_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.4395405054092407,True
+201_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9234622716903687,True
+202_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9360154867172241,True
+203_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8479099273681641,True
+204_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9490774869918823,True
+205_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7754408121109009,True
+206_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9429267644882202,True
+207_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9751882553100586,True
+208_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.97293621301651,True
+209_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9595409631729126,True
+20_A.PNG,AMD,Normal,0.4090764820575714,False
+210_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9533101320266724,True
+211_D.PNG,Diabetic Retinopathy,Glaucoma,0.5642421841621399,False
+212_D.PNG,Diabetic Retinopathy,Normal,0.4288725256919861,False
+213_D.PNG,Diabetic Retinopathy,AMD,0.7020673155784607,False
+214_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9004384279251099,True
+215_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8851146697998047,True
+216_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.4986661672592163,True
+217_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9336672425270081,True
+218_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9771530628204346,True
+219_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8295822739601135,True
+21_A.PNG,AMD,Diabetic Retinopathy,0.41771721839904785,False
+220_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.46629858016967773,True
+221_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7223891019821167,True
+222_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.89552903175354,True
+223_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9824485778808594,True
+224_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9534958600997925,True
+225_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9795717597007751,True
+226_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9893200397491455,True
+227_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9447917938232422,True
+228_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9522073268890381,True
+229_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8821063041687012,True
+22_A.PNG,AMD,AMD,0.8920809626579285,True
+230_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.975170373916626,True
+231_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8914778828620911,True
+232_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8704836368560791,True
+233_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9519038200378418,True
+234_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9923133850097656,True
+235_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9829567670822144,True
+236_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9658045768737793,True
+237_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9195447564125061,True
+238_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9870104789733887,True
+239_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9624325037002563,True
+23_A.PNG,AMD,AMD,0.6042052507400513,True
+240_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9826076626777649,True
+241_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9908883571624756,True
+242_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9221075773239136,True
+243_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9560294151306152,True
+244_D.PNG,Diabetic Retinopathy,Normal,0.9804997444152832,False
+245_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8936464190483093,True
+246_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9907270669937134,True
+247_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.985644519329071,True
+248_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8748960494995117,True
+249_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9888719320297241,True
+24_A.PNG,AMD,AMD,0.9657719135284424,True
+250_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9934712648391724,True
+251_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9413005709648132,True
+252_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9943179488182068,True
+253_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9869929552078247,True
+254_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.860284686088562,True
+255_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9877976179122925,True
+256_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9415276050567627,True
+257_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8460745811462402,True
+258_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9110678434371948,True
+259_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7159948348999023,True
+25_A.PNG,AMD,AMD,0.9604849815368652,True
+260_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9679110050201416,True
+261_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9922722578048706,True
+262_D.PNG,Diabetic Retinopathy,Glaucoma,0.525293231010437,False
+263_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8268327116966248,True
+264_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8440898656845093,True
+265_D.PNG,Diabetic Retinopathy,Glaucoma,0.5243836045265198,False
+266_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9728648662567139,True
+267_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9882720708847046,True
+268_D.PNG,Diabetic Retinopathy,Glaucoma,0.5434243679046631,False
+269_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9341400861740112,True
+26_A.PNG,AMD,AMD,0.8903520107269287,True
+270_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9830232262611389,True
+271_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6992387771606445,True
+272_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9772684574127197,True
+273_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5815590023994446,True
+274_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9684123992919922,True
+275_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9810880422592163,True
+276_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8842638731002808,True
+277_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9613049030303955,True
+278_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9931786060333252,True
+279_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8491191864013672,True
+27_A.PNG,AMD,AMD,0.7466219663619995,True
+280_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6734746694564819,True
+281_D.PNG,Diabetic Retinopathy,Glaucoma,0.5329814553260803,False
+282_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9594460725784302,True
+283_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6220885515213013,True
+284_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9542030096054077,True
+285_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.924689769744873,True
+286_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8223057985305786,True
+287_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9913029074668884,True
+288_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6790526509284973,True
+289_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9851760268211365,True
+28_A.PNG,AMD,AMD,0.5812404155731201,True
+290_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9873173832893372,True
+291_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9269665479660034,True
+292_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9732254147529602,True
+293_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8403737545013428,True
+294_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.975443422794342,True
+295_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9637300968170166,True
+296_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9916133880615234,True
+297_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8712543249130249,True
+298_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9701893329620361,True
+299_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9907647371292114,True
+29_A.PNG,AMD,AMD,0.8764452934265137,True
+2_A.PNG,AMD,AMD,0.7754027843475342,True
+300_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8498857021331787,True
+301_G.PNG,Glaucoma,Glaucoma,0.9713813066482544,True
+302_G.PNG,Glaucoma,Glaucoma,0.9648104310035706,True
+303_G.PNG,Glaucoma,Glaucoma,0.9596699476242065,True
+304_G.PNG,Glaucoma,Glaucoma,0.48783576488494873,True
+305_G.PNG,Glaucoma,AMD,0.5464246273040771,False
+306_G.PNG,Glaucoma,Glaucoma,0.9708807468414307,True
+307_G.PNG,Glaucoma,Glaucoma,0.9883270263671875,True
+308_G.PNG,Glaucoma,Glaucoma,0.9834401607513428,True
+309_G.PNG,Glaucoma,Glaucoma,0.9886877536773682,True
+30_A.PNG,AMD,AMD,0.7006526589393616,True
+310_G.PNG,Glaucoma,Glaucoma,0.9103589057922363,True
+311_G.PNG,Glaucoma,Glaucoma,0.8813436031341553,True
+312_G.PNG,Glaucoma,Glaucoma,0.6354385614395142,True
+313_G.PNG,Glaucoma,Glaucoma,0.5103030800819397,True
+314_G.PNG,Glaucoma,Glaucoma,0.6923073530197144,True
+315_G.PNG,Glaucoma,Glaucoma,0.795589804649353,True
+316_G.PNG,Glaucoma,Glaucoma,0.9838581085205078,True
+317_G.PNG,Glaucoma,Glaucoma,0.9768786430358887,True
+318_G.PNG,Glaucoma,Glaucoma,0.9734591841697693,True
+319_G.PNG,Glaucoma,Glaucoma,0.9866373538970947,True
+31_A.PNG,AMD,Diabetic Retinopathy,0.6898109316825867,False
+320_G.PNG,Glaucoma,Glaucoma,0.9251997470855713,True
+321_G.PNG,Glaucoma,Glaucoma,0.7340631484985352,True
+322_G.PNG,Glaucoma,Glaucoma,0.9309698939323425,True
+323_G.PNG,Glaucoma,Glaucoma,0.970393180847168,True
+324_G.PNG,Glaucoma,Glaucoma,0.990602433681488,True
+325_G.PNG,Glaucoma,Glaucoma,0.988396167755127,True
+326_G.PNG,Glaucoma,Glaucoma,0.9880549907684326,True
+327_G.PNG,Glaucoma,Glaucoma,0.8358067274093628,True
+328_G.PNG,Glaucoma,Glaucoma,0.9568784236907959,True
+329_G.PNG,Glaucoma,Glaucoma,0.6992228627204895,True
+32_A.PNG,AMD,AMD,0.9162313938140869,True
+330_G.PNG,Glaucoma,Glaucoma,0.9857182502746582,True
+331_G.PNG,Glaucoma,Glaucoma,0.8141380548477173,True
+332_G.PNG,Glaucoma,Glaucoma,0.9718027114868164,True
+333_G.PNG,Glaucoma,Glaucoma,0.9815958738327026,True
+334_G.PNG,Glaucoma,Glaucoma,0.9840948581695557,True
+335_G.PNG,Glaucoma,Glaucoma,0.9696376323699951,True
+336_G.PNG,Glaucoma,Glaucoma,0.9272705316543579,True
+337_G.PNG,Glaucoma,Glaucoma,0.9610804319381714,True
+338_G.PNG,Glaucoma,Glaucoma,0.8434863090515137,True
+339_G.PNG,Glaucoma,Glaucoma,0.9074419736862183,True
+33_A.PNG,AMD,AMD,0.9365699291229248,True
+340_G.PNG,Glaucoma,Glaucoma,0.7943134307861328,True
+341_G.PNG,Glaucoma,Glaucoma,0.9748031497001648,True
+342_G.PNG,Glaucoma,Glaucoma,0.7224853038787842,True
+343_G.PNG,Glaucoma,Glaucoma,0.9528791904449463,True
+344_G.PNG,Glaucoma,Glaucoma,0.7190995812416077,True
+345_G.PNG,Glaucoma,Glaucoma,0.5010600090026855,True
+346_G.PNG,Glaucoma,Glaucoma,0.954283595085144,True
+347_G.PNG,Glaucoma,Glaucoma,0.9775372743606567,True
+348_G.PNG,Glaucoma,Glaucoma,0.7504643201828003,True
+349_G.PNG,Glaucoma,Glaucoma,0.9562718868255615,True
+34_A.PNG,AMD,AMD,0.9025468230247498,True
+350_G.PNG,Glaucoma,Glaucoma,0.9848968982696533,True
+351_G.PNG,Glaucoma,Glaucoma,0.7497684359550476,True
+352_G.PNG,Glaucoma,Glaucoma,0.9009441137313843,True
+353_G.PNG,Glaucoma,Glaucoma,0.9805095195770264,True
+354_G.PNG,Glaucoma,Glaucoma,0.989661693572998,True
+355_G.PNG,Glaucoma,Glaucoma,0.938407301902771,True
+356_G.PNG,Glaucoma,Glaucoma,0.9627017974853516,True
+357_G.PNG,Glaucoma,Glaucoma,0.9817036986351013,True
+358_G.PNG,Glaucoma,Glaucoma,0.8929499983787537,True
+359_G.PNG,Glaucoma,Glaucoma,0.6791704893112183,True
+35_A.PNG,AMD,AMD,0.7617975473403931,True
+360_G.PNG,Glaucoma,Glaucoma,0.9880049228668213,True
+361_G.PNG,Glaucoma,Glaucoma,0.9772012829780579,True
+362_G.PNG,Glaucoma,Glaucoma,0.9915308356285095,True
+363_G.PNG,Glaucoma,Glaucoma,0.9828516840934753,True
+364_G.PNG,Glaucoma,Glaucoma,0.9755607843399048,True
+365_G.PNG,Glaucoma,Glaucoma,0.9557104110717773,True
+366_G.PNG,Glaucoma,Glaucoma,0.9093151092529297,True
+367_G.PNG,Glaucoma,Glaucoma,0.8967655897140503,True
+368_G.PNG,Glaucoma,Glaucoma,0.962722659111023,True
+369_G.PNG,Glaucoma,Glaucoma,0.7440632581710815,True
+36_A.PNG,AMD,AMD,0.7200980186462402,True
+370_G.PNG,Glaucoma,Glaucoma,0.9339618682861328,True
+371_G.PNG,Glaucoma,Glaucoma,0.9308168888092041,True
+372_G.PNG,Glaucoma,Glaucoma,0.9609607458114624,True
+373_G.PNG,Glaucoma,Glaucoma,0.9903677701950073,True
+374_G.PNG,Glaucoma,Glaucoma,0.945074737071991,True
+375_G.PNG,Glaucoma,Glaucoma,0.8695711493492126,True
+376_G.PNG,Glaucoma,Glaucoma,0.9401177763938904,True
+377_G.PNG,Glaucoma,Glaucoma,0.7390424013137817,True
+378_G.PNG,Glaucoma,Glaucoma,0.8571805953979492,True
+379_G.PNG,Glaucoma,Glaucoma,0.9548146724700928,True
+37_A.PNG,AMD,AMD,0.7273780107498169,True
+380_G.PNG,Glaucoma,Glaucoma,0.9781150817871094,True
+381_G.PNG,Glaucoma,Glaucoma,0.9167011976242065,True
+382_G.PNG,Glaucoma,Glaucoma,0.9520336985588074,True
+383_G.PNG,Glaucoma,Normal,0.7941485047340393,False
+384_G.PNG,Glaucoma,Glaucoma,0.9855225682258606,True
+385_G.PNG,Glaucoma,Glaucoma,0.9316587448120117,True
+386_G.PNG,Glaucoma,Glaucoma,0.9743704795837402,True
+387_G.PNG,Glaucoma,Glaucoma,0.9834929704666138,True
+388_G.PNG,Glaucoma,Glaucoma,0.9576143026351929,True
+389_G.PNG,Glaucoma,Glaucoma,0.9374582767486572,True
+38_A.PNG,AMD,AMD,0.8124713897705078,True
+390_G.PNG,Glaucoma,Glaucoma,0.7559312582015991,True
+391_G.PNG,Glaucoma,Glaucoma,0.9121792316436768,True
+392_G.PNG,Glaucoma,Glaucoma,0.7177526950836182,True
+393_G.PNG,Glaucoma,Glaucoma,0.8030461072921753,True
+394_G.PNG,Glaucoma,Glaucoma,0.9402570128440857,True
+395_G.PNG,Glaucoma,Glaucoma,0.9775762557983398,True
+396_G.PNG,Glaucoma,Glaucoma,0.960224986076355,True
+397_G.PNG,Glaucoma,Glaucoma,0.9798746109008789,True
+398_G.PNG,Glaucoma,Glaucoma,0.9776414632797241,True
+399_G.PNG,Glaucoma,Glaucoma,0.9160171747207642,True
+39_A.PNG,AMD,AMD,0.9148879647254944,True
+3_A.PNG,AMD,Glaucoma,0.4615989327430725,False
+400_G.PNG,Glaucoma,Glaucoma,0.935684084892273,True
+401_G.PNG,Glaucoma,Glaucoma,0.9754754900932312,True
+402_G.PNG,Glaucoma,Glaucoma,0.9732787013053894,True
+403_G.PNG,Glaucoma,Glaucoma,0.7848432064056396,True
+404_G.PNG,Glaucoma,Glaucoma,0.9646850824356079,True
+405_G.PNG,Glaucoma,Glaucoma,0.964980959892273,True
+406_G.PNG,Glaucoma,Glaucoma,0.9744481444358826,True
+407_G.PNG,Glaucoma,Glaucoma,0.8145089149475098,True
+408_G.PNG,Glaucoma,Diabetic Retinopathy,0.5598964691162109,False
+409_G.PNG,Glaucoma,Glaucoma,0.9572186470031738,True
+40_A.PNG,AMD,AMD,0.9501843452453613,True
+410_G.PNG,Glaucoma,Glaucoma,0.9662067890167236,True
+411_G.PNG,Glaucoma,Glaucoma,0.9250138998031616,True
+412_G.PNG,Glaucoma,Glaucoma,0.6531334519386292,True
+413_G.PNG,Glaucoma,Glaucoma,0.9359172582626343,True
+414_G.PNG,Glaucoma,Glaucoma,0.8415749073028564,True
+415_G.PNG,Glaucoma,Diabetic Retinopathy,0.6739149689674377,False
+416_G.PNG,Glaucoma,Glaucoma,0.7188519835472107,True
+417_G.PNG,Glaucoma,Glaucoma,0.6205471754074097,True
+418_G.PNG,Glaucoma,Glaucoma,0.8993834257125854,True
+419_G.PNG,Glaucoma,Glaucoma,0.7637495994567871,True
+41_A.PNG,AMD,AMD,0.9205727577209473,True
+420_G.PNG,Glaucoma,Glaucoma,0.9413269758224487,True
+421_G.PNG,Glaucoma,Glaucoma,0.7290662527084351,True
+422_G.PNG,Glaucoma,Glaucoma,0.883613646030426,True
+423_G.PNG,Glaucoma,Glaucoma,0.9084888696670532,True
+424_G.PNG,Glaucoma,Glaucoma,0.9020376205444336,True
+425_G.PNG,Glaucoma,Glaucoma,0.9715889692306519,True
+426_G.PNG,Glaucoma,Glaucoma,0.9775322675704956,True
+427_G.PNG,Glaucoma,Glaucoma,0.7961675524711609,True
+428_G.PNG,Glaucoma,Glaucoma,0.9727405309677124,True
+429_G.PNG,Glaucoma,Glaucoma,0.5680552124977112,True
+42_A.PNG,AMD,AMD,0.8477800488471985,True
+430_G.PNG,Glaucoma,Glaucoma,0.6035926342010498,True
+431_G.PNG,Glaucoma,Glaucoma,0.9417569637298584,True
+432_G.PNG,Glaucoma,Glaucoma,0.8096684217453003,True
+433_G.PNG,Glaucoma,Glaucoma,0.9607976078987122,True
+434_G.PNG,Glaucoma,Glaucoma,0.9742064476013184,True
+435_G.PNG,Glaucoma,Diabetic Retinopathy,0.5976820588111877,False
+436_G.PNG,Glaucoma,Glaucoma,0.9758580327033997,True
+437_G.PNG,Glaucoma,Glaucoma,0.978804349899292,True
+438_G.PNG,Glaucoma,Glaucoma,0.9691156148910522,True
+439_G.PNG,Glaucoma,Glaucoma,0.9727905988693237,True
+43_A.PNG,AMD,AMD,0.8072047233581543,True
+440_G.PNG,Glaucoma,Glaucoma,0.9755662083625793,True
+441_G.PNG,Glaucoma,Glaucoma,0.7699576616287231,True
+442_G.PNG,Glaucoma,Glaucoma,0.7736614942550659,True
+443_G.PNG,Glaucoma,Glaucoma,0.8994306325912476,True
+444_G.PNG,Glaucoma,Glaucoma,0.9843271374702454,True
+445_G.PNG,Glaucoma,Glaucoma,0.5608245134353638,True
+446_G.PNG,Glaucoma,Glaucoma,0.8599313497543335,True
+447_G.PNG,Glaucoma,Glaucoma,0.989533543586731,True
+448_G.PNG,Glaucoma,Glaucoma,0.9912151098251343,True
+449_G.PNG,Glaucoma,Glaucoma,0.939996600151062,True
+44_A.PNG,AMD,AMD,0.8485947847366333,True
+450_G.PNG,Glaucoma,Glaucoma,0.9579160213470459,True
+451_N.PNG,Normal,Normal,0.6012088060379028,True
+452_N.PNG,Normal,Normal,0.9521732926368713,True
+453_N.PNG,Normal,Normal,0.9834706783294678,True
+454_N.PNG,Normal,Normal,0.9898325204849243,True
+455_N.PNG,Normal,Normal,0.9157729148864746,True
+456_N.PNG,Normal,Glaucoma,0.6203924417495728,False
+457_N.PNG,Normal,Normal,0.9416060447692871,True
+458_N.PNG,Normal,Normal,0.977302074432373,True
+459_N.PNG,Normal,Normal,0.4366685748100281,True
+45_A.PNG,AMD,AMD,0.7248406410217285,True
+460_N.PNG,Normal,Normal,0.5858590602874756,True
+461_N.PNG,Normal,Normal,0.889773964881897,True
+462_N.PNG,Normal,Normal,0.9665861129760742,True
+463_N.PNG,Normal,Normal,0.8752821683883667,True
+464_N.PNG,Normal,Normal,0.7765835523605347,True
+465_N.PNG,Normal,Normal,0.9210388660430908,True
+466_N.PNG,Normal,Normal,0.8806819915771484,True
+467_N.PNG,Normal,Normal,0.9439855217933655,True
+468_N.PNG,Normal,Normal,0.8851180076599121,True
+469_N.PNG,Normal,Normal,0.821851372718811,True
+46_A.PNG,AMD,AMD,0.6723641157150269,True
+470_N.PNG,Normal,Normal,0.8910659551620483,True
+471_N.PNG,Normal,Normal,0.9743348360061646,True
+472_N.PNG,Normal,Normal,0.9386796951293945,True
+473_N.PNG,Normal,Normal,0.9511319398880005,True
+474_N.PNG,Normal,Normal,0.9186643362045288,True
+475_N.PNG,Normal,Normal,0.9053911566734314,True
+476_N.PNG,Normal,Glaucoma,0.5072295665740967,False
+477_N.PNG,Normal,Normal,0.8706406354904175,True
+478_N.PNG,Normal,Normal,0.6482130289077759,True
+479_N.PNG,Normal,Normal,0.9110898971557617,True
+47_A.PNG,AMD,AMD,0.7478728294372559,True
+480_N.PNG,Normal,Normal,0.845827579498291,True
+481_N.PNG,Normal,Normal,0.9608317017555237,True
+482_N.PNG,Normal,Normal,0.9305701851844788,True
+483_N.PNG,Normal,Normal,0.9289249181747437,True
+484_N.PNG,Normal,Normal,0.9549446105957031,True
+485_N.PNG,Normal,Normal,0.9447705745697021,True
+486_N.PNG,Normal,Normal,0.7007788419723511,True
+487_N.PNG,Normal,Normal,0.8582819104194641,True
+488_N.PNG,Normal,Normal,0.9433007836341858,True
+489_N.PNG,Normal,Normal,0.8625509142875671,True
+48_A.PNG,AMD,AMD,0.9065604209899902,True
+490_N.PNG,Normal,Normal,0.9359464049339294,True
+491_N.PNG,Normal,Normal,0.8792986869812012,True
+492_N.PNG,Normal,Normal,0.9428826570510864,True
+493_N.PNG,Normal,Normal,0.8376976251602173,True
+494_N.PNG,Normal,Normal,0.947555422782898,True
+495_N.PNG,Normal,Normal,0.9272568225860596,True
+496_N.PNG,Normal,Normal,0.9542944431304932,True
+497_N.PNG,Normal,Normal,0.8614327907562256,True
+498_N.PNG,Normal,Normal,0.9096660614013672,True
+499_N.PNG,Normal,Normal,0.9085472226142883,True
+49_A.PNG,AMD,AMD,0.941459059715271,True
+4_A.PNG,AMD,AMD,0.9464157819747925,True
+500_N.PNG,Normal,Normal,0.943878173828125,True
+501_N.PNG,Normal,Normal,0.9767154455184937,True
+502_N.PNG,Normal,Normal,0.7533893585205078,True
+503_N.PNG,Normal,Normal,0.9117999076843262,True
+504_N.PNG,Normal,Normal,0.932157039642334,True
+505_N.PNG,Normal,Normal,0.9641286134719849,True
+506_N.PNG,Normal,Normal,0.9394641518592834,True
+507_N.PNG,Normal,Normal,0.9518300890922546,True
+508_N.PNG,Normal,Normal,0.9768824577331543,True
+509_N.PNG,Normal,Normal,0.9550530910491943,True
+50_A.PNG,AMD,AMD,0.8242607116699219,True
+510_N.PNG,Normal,Normal,0.9288506507873535,True
+511_N.PNG,Normal,Normal,0.9246300458908081,True
+512_N.PNG,Normal,Normal,0.9272454977035522,True
+513_N.PNG,Normal,Normal,0.960949182510376,True
+514_N.PNG,Normal,Normal,0.9575313925743103,True
+515_N.PNG,Normal,Normal,0.9605118036270142,True
+516_N.PNG,Normal,Normal,0.8704984784126282,True
+517_N.PNG,Normal,Normal,0.9534031748771667,True
+518_N.PNG,Normal,Normal,0.9415833353996277,True
+519_N.PNG,Normal,Normal,0.7779306173324585,True
+51_A.PNG,AMD,AMD,0.8945996761322021,True
+520_N.PNG,Normal,Normal,0.9492527842521667,True
+522_N.PNG,Normal,Normal,0.9269246459007263,True
+523_N.PNG,Normal,Normal,0.9378297328948975,True
+524_N.PNG,Normal,Normal,0.9265083074569702,True
+525_N.PNG,Normal,Normal,0.8275653123855591,True
+526_N.PNG,Normal,Normal,0.910224437713623,True
+527_N.PNG,Normal,Normal,0.7455695867538452,True
+528_N.PNG,Normal,Normal,0.953133225440979,True
+529_N.PNG,Normal,Normal,0.8642511367797852,True
+52_A.PNG,AMD,AMD,0.9226509928703308,True
+530_N.PNG,Normal,Normal,0.8303139805793762,True
+531_N.PNG,Normal,Normal,0.7207658886909485,True
+532_N.PNG,Normal,Normal,0.946749210357666,True
+533_N.PNG,Normal,Normal,0.9159886240959167,True
+534_N.PNG,Normal,Normal,0.6196923851966858,True
+535_N.PNG,Normal,Normal,0.9411710500717163,True
+536_N.PNG,Normal,Normal,0.9478456974029541,True
+537_N.PNG,Normal,Normal,0.9431070685386658,True
+538_N.PNG,Normal,Normal,0.8145092725753784,True
+539_N.PNG,Normal,Normal,0.8883165121078491,True
+53_A.PNG,AMD,AMD,0.8929585218429565,True
+540_N.PNG,Normal,Normal,0.8567359447479248,True
+541_N.PNG,Normal,Normal,0.8059494495391846,True
+542_N.PNG,Normal,Normal,0.9363495707511902,True
+543_N.PNG,Normal,Normal,0.9330570101737976,True
+544_N.PNG,Normal,Normal,0.9710096716880798,True
+545_N.PNG,Normal,Normal,0.9402856826782227,True
+546_N.PNG,Normal,Normal,0.9214494228363037,True
+547_N.PNG,Normal,Normal,0.9747148156166077,True
+548_N.PNG,Normal,Normal,0.9594454765319824,True
+549_N.PNG,Normal,Normal,0.748746395111084,True
+54_A.PNG,AMD,AMD,0.9193276166915894,True
+550_N.PNG,Normal,Normal,0.930614709854126,True
+551_N.PNG,Normal,Normal,0.8904653787612915,True
+552_N.PNG,Normal,Normal,0.7941077351570129,True
+553_N.PNG,Normal,Normal,0.9698889255523682,True
+554_N.PNG,Normal,Normal,0.8509939312934875,True
+555_N.PNG,Normal,Normal,0.9423809051513672,True
+556_N.PNG,Normal,Normal,0.8497140407562256,True
+557_N.PNG,Normal,Normal,0.971015453338623,True
+558_N.PNG,Normal,Normal,0.9548696875572205,True
+559_N.PNG,Normal,Normal,0.9735630750656128,True
+55_A.PNG,AMD,AMD,0.6362394094467163,True
+560_N.PNG,Normal,Normal,0.5411204099655151,True
+561_N.PNG,Normal,Normal,0.9709975123405457,True
+562_N.PNG,Normal,Normal,0.967363715171814,True
+563_N.PNG,Normal,Normal,0.9584491848945618,True
+564_N.PNG,Normal,Normal,0.9706217646598816,True
+565_N.PNG,Normal,Normal,0.8517812490463257,True
+566_N.PNG,Normal,Normal,0.6210722327232361,True
+567_N.PNG,Normal,Normal,0.954476535320282,True
+568_N.PNG,Normal,Normal,0.8852710723876953,True
+569_N.PNG,Normal,Normal,0.9096616506576538,True
+56_A.PNG,AMD,AMD,0.6397256851196289,True
+570_N.PNG,Normal,Normal,0.9462913274765015,True
+571_N.PNG,Normal,Normal,0.9456280469894409,True
+572_N.PNG,Normal,Normal,0.8648185133934021,True
+573_N.PNG,Normal,Normal,0.9740967750549316,True
+574_N.PNG,Normal,Normal,0.9262971878051758,True
+575_N.PNG,Normal,Normal,0.9261274337768555,True
+576_N.PNG,Normal,Normal,0.9332010746002197,True
+577_N.PNG,Normal,Normal,0.9662139415740967,True
+578_N.PNG,Normal,Normal,0.9319122433662415,True
+579_N.PNG,Normal,Normal,0.5840701460838318,True
+57_A.PNG,AMD,AMD,0.5043132305145264,True
+580_N.PNG,Normal,Normal,0.9471735954284668,True
+581_N.PNG,Normal,Normal,0.9079486727714539,True
+582_N.PNG,Normal,Normal,0.9365098476409912,True
+583_N.PNG,Normal,Normal,0.8753972053527832,True
+584_N.PNG,Normal,Normal,0.5160419344902039,True
+585_N.PNG,Normal,Normal,0.8906962871551514,True
+586_N.PNG,Normal,Normal,0.6283206939697266,True
+587_N.PNG,Normal,Normal,0.8766005039215088,True
+588_N.PNG,Normal,Normal,0.6305040121078491,True
+589_N.PNG,Normal,Normal,0.9171984195709229,True
+58_A.PNG,AMD,AMD,0.9685698747634888,True
+590_N.PNG,Normal,Normal,0.8476269245147705,True
+591_N.PNG,Normal,Normal,0.8993756771087646,True
+592_N.PNG,Normal,Normal,0.9406924247741699,True
+593_N.PNG,Normal,Normal,0.9383952021598816,True
+594_N.PNG,Normal,Normal,0.7893193960189819,True
+595_N.PNG,Normal,Normal,0.9569435119628906,True
+596_N.PNG,Normal,Normal,0.9614243507385254,True
+597_N.PNG,Normal,Normal,0.842524528503418,True
+598_N.PNG,Normal,Normal,0.7265067100524902,True
+599_N.PNG,Normal,Normal,0.9668747186660767,True
+59_A.PNG,AMD,AMD,0.5776153206825256,True
+5_A.PNG,AMD,AMD,0.72455894947052,True
+600_N.PNG,Normal,Normal,0.9169552326202393,True
+601_A.PNG,AMD,AMD,0.570925772190094,True
+602_A.PNG,AMD,Glaucoma,0.7614946365356445,False
+603_A.PNG,AMD,AMD,0.910285234451294,True
+604_A.PNG,AMD,AMD,0.6300500631332397,True
+605_A.PNG,AMD,AMD,0.783301055431366,True
+606_A.PNG,AMD,AMD,0.67665034532547,True
+607_A.PNG,AMD,AMD,0.8833287954330444,True
+608_A.PNG,AMD,AMD,0.798205554485321,True
+609_A.PNG,AMD,AMD,0.7790934443473816,True
+60_A.PNG,AMD,Diabetic Retinopathy,0.9264553785324097,False
+610_A.PNG,AMD,AMD,0.8859052062034607,True
+611_A.PNG,AMD,AMD,0.9481266736984253,True
+612_A.PNG,AMD,AMD,0.8507939577102661,True
+613_A.PNG,AMD,AMD,0.9342297315597534,True
+614_A.PNG,AMD,AMD,0.9054323434829712,True
+615_A.PNG,AMD,AMD,0.9455555081367493,True
+616_A.PNG,AMD,AMD,0.9488340616226196,True
+617_A.PNG,AMD,AMD,0.9299293160438538,True
+618_A.PNG,AMD,AMD,0.9541711211204529,True
+619_A.PNG,AMD,Diabetic Retinopathy,0.49652671813964844,False
+61_A.PNG,AMD,AMD,0.9404411315917969,True
+620_A.PNG,AMD,AMD,0.949602484703064,True
+621_A.PNG,AMD,AMD,0.9769889116287231,True
+622_A.PNG,AMD,AMD,0.9420686960220337,True
+623_A.PNG,AMD,AMD,0.9535865783691406,True
+624_A.PNG,AMD,AMD,0.9712490439414978,True
+625_A.PNG,AMD,AMD,0.8583718538284302,True
+626_A.PNG,AMD,AMD,0.9205241203308105,True
+627_A.PNG,AMD,AMD,0.7320193648338318,True
+628_A.PNG,AMD,AMD,0.5745097398757935,True
+629_A.PNG,AMD,AMD,0.6688747406005859,True
+62_A.PNG,AMD,AMD,0.9364364147186279,True
+630_A.PNG,AMD,Diabetic Retinopathy,0.7160328030586243,False
+631_A.PNG,AMD,Diabetic Retinopathy,0.3547428250312805,False
+632_A.PNG,AMD,AMD,0.9398354887962341,True
+633_A.PNG,AMD,AMD,0.9211103916168213,True
+634_A.PNG,AMD,AMD,0.8967280387878418,True
+635_A.PNG,AMD,AMD,0.852492094039917,True
+636_A.PNG,AMD,AMD,0.7413190603256226,True
+637_A.PNG,AMD,AMD,0.5487855672836304,True
+638_A.PNG,AMD,AMD,0.9474093317985535,True
+639_A.PNG,AMD,AMD,0.971103310585022,True
+63_A.PNG,AMD,AMD,0.8449586629867554,True
+640_A.PNG,AMD,AMD,0.9180617928504944,True
+641_A.PNG,AMD,AMD,0.9644473791122437,True
+642_A.PNG,AMD,Diabetic Retinopathy,0.49999910593032837,False
+643_A.PNG,AMD,AMD,0.8498506546020508,True
+645_A.PNG,AMD,AMD,0.8593305349349976,True
+646_A.PNG,AMD,AMD,0.7414723038673401,True
+647_A.PNG,AMD,AMD,0.5381269454956055,True
+648_A.PNG,AMD,AMD,0.9379509687423706,True
+649_A.PNG,AMD,Diabetic Retinopathy,0.42706382274627686,False
+64_A.PNG,AMD,AMD,0.9569664001464844,True
+650_A.PNG,AMD,AMD,0.8247737288475037,True
+651_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9734216928482056,True
+652_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9309569597244263,True
+653_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9857708215713501,True
+654_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7122328281402588,True
+655_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9276227355003357,True
+656_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7693741321563721,True
+657_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5917592644691467,True
+658_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9544035196304321,True
+659_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7408361434936523,True
+65_A.PNG,AMD,AMD,0.9182525277137756,True
+660_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9304051399230957,True
+661_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9881305694580078,True
+662_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5801047682762146,True
+663_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9412277340888977,True
+664_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8656773567199707,True
+665_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9474055767059326,True
+666_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9581615924835205,True
+667_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7241923809051514,True
+668_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5348607897758484,True
+669_D.PNG,Diabetic Retinopathy,Glaucoma,0.47163692116737366,False
+66_A.PNG,AMD,AMD,0.9225831031799316,True
+670_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8476247787475586,True
+671_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.948199987411499,True
+672_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6286818981170654,True
+673_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8206862211227417,True
+674_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5076323747634888,True
+675_D.PNG,Diabetic Retinopathy,Glaucoma,0.4625574052333832,False
+676_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.5661472082138062,True
+677_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9560949802398682,True
+678_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9787616729736328,True
+679_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9449011087417603,True
+67_A.PNG,AMD,AMD,0.9347820281982422,True
+680_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9892879128456116,True
+681_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9612438678741455,True
+682_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.942206859588623,True
+683_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9621067643165588,True
+684_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.7708052396774292,True
+685_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9598862528800964,True
+686_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9915152192115784,True
+687_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9723562002182007,True
+688_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9891308546066284,True
+689_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6536062955856323,True
+68_A.PNG,AMD,AMD,0.6065375804901123,True
+690_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9624707102775574,True
+691_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9921855330467224,True
+692_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9733254909515381,True
+693_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9933187961578369,True
+694_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8651667833328247,True
+695_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9598406553268433,True
+696_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.6760990619659424,True
+697_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9475665092468262,True
+698_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9807040691375732,True
+699_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.9916266202926636,True
+69_A.PNG,AMD,AMD,0.5098304152488708,True
+6_A.PNG,AMD,AMD,0.6570415496826172,True
+700_D.PNG,Diabetic Retinopathy,Diabetic Retinopathy,0.8336955904960632,True
+701_G.PNG,Glaucoma,Glaucoma,0.9774900674819946,True
+702_G.PNG,Glaucoma,Glaucoma,0.9773046970367432,True
+703_G.PNG,Glaucoma,Glaucoma,0.9496102333068848,True
+704_G.PNG,Glaucoma,Glaucoma,0.9366273880004883,True
+705_G.PNG,Glaucoma,Glaucoma,0.9496191143989563,True
+706_G.PNG,Glaucoma,Glaucoma,0.6934669017791748,True
+707_G.PNG,Glaucoma,Glaucoma,0.9386700987815857,True
+708_G.PNG,Glaucoma,Glaucoma,0.5403444766998291,True
+709_G.PNG,Glaucoma,Glaucoma,0.9616230726242065,True
+70_A.PNG,AMD,AMD,0.8960427045822144,True
+710_G.PNG,Glaucoma,Glaucoma,0.9778968095779419,True
+711_G.PNG,Glaucoma,Glaucoma,0.934840977191925,True
+712_G.PNG,Glaucoma,Glaucoma,0.6121011972427368,True
+714_G.PNG,Glaucoma,Glaucoma,0.9898766279220581,True
+715_G.PNG,Glaucoma,Glaucoma,0.7598903179168701,True
+716_G.PNG,Glaucoma,Glaucoma,0.9867342710494995,True
+717_G.PNG,Glaucoma,Glaucoma,0.9603481292724609,True
+718_G.PNG,Glaucoma,Glaucoma,0.4420027732849121,True
+719_G.PNG,Glaucoma,Glaucoma,0.92715984582901,True
+71_A.PNG,AMD,AMD,0.9470043182373047,True
+720_G.PNG,Glaucoma,Glaucoma,0.4782812297344208,True
+721_G.PNG,Glaucoma,Glaucoma,0.9226289987564087,True
+722_G.PNG,Glaucoma,Glaucoma,0.9932628273963928,True
+723_G.PNG,Glaucoma,Glaucoma,0.9897489547729492,True
+724_G.PNG,Glaucoma,Glaucoma,0.9664336442947388,True
+725_G.PNG,Glaucoma,Glaucoma,0.833021879196167,True
+726_G.PNG,Glaucoma,Glaucoma,0.6989153027534485,True
+727_G.PNG,Glaucoma,Glaucoma,0.9324599504470825,True
+728_G.PNG,Glaucoma,Glaucoma,0.975985050201416,True
+729_G.PNG,Glaucoma,Glaucoma,0.6567240953445435,True
+72_A.PNG,AMD,AMD,0.7685904502868652,True
+730_G.PNG,Glaucoma,Glaucoma,0.9217069745063782,True
+731_G.PNG,Glaucoma,Normal,0.5985403656959534,False
+732_G.PNG,Glaucoma,Glaucoma,0.977471649646759,True
+733_G.PNG,Glaucoma,Glaucoma,0.9937707185745239,True
+734_G.PNG,Glaucoma,Glaucoma,0.7089715003967285,True
+735_G.PNG,Glaucoma,Glaucoma,0.6028475761413574,True
+736_G.PNG,Glaucoma,Glaucoma,0.9737626314163208,True
+737_G.PNG,Glaucoma,Glaucoma,0.9564282298088074,True
+738_G.PNG,Glaucoma,Glaucoma,0.9919083714485168,True
+739_G.PNG,Glaucoma,Diabetic Retinopathy,0.45164954662323,False
+73_A.PNG,AMD,AMD,0.8591021299362183,True
+740_G.PNG,Glaucoma,Glaucoma,0.9708218574523926,True
+741_G.PNG,Glaucoma,Glaucoma,0.7109892964363098,True
+742_G.PNG,Glaucoma,Glaucoma,0.6710238456726074,True
+743_G.PNG,Glaucoma,Glaucoma,0.9120090007781982,True
+744_G.PNG,Glaucoma,Glaucoma,0.902435302734375,True
+745_G.PNG,Glaucoma,Glaucoma,0.9565234184265137,True
+746_G.PNG,Glaucoma,Glaucoma,0.8999689817428589,True
+747_G.PNG,Glaucoma,Glaucoma,0.9195088744163513,True
+748_G.PNG,Glaucoma,Glaucoma,0.9357529878616333,True
+749_G.PNG,Glaucoma,Glaucoma,0.9443264007568359,True
+74_A.PNG,AMD,AMD,0.8413223028182983,True
+750_G.PNG,Glaucoma,Glaucoma,0.8420795798301697,True
+751_N.PNG,Normal,Normal,0.8720608949661255,True
+752_N.PNG,Normal,Normal,0.9786968231201172,True
+753_N.PNG,Normal,Normal,0.9189810752868652,True
+754_N.PNG,Normal,Normal,0.977784276008606,True
+755_N.PNG,Normal,Glaucoma,0.9718782901763916,False
+756_N.PNG,Normal,Normal,0.7686147689819336,True
+757_N.PNG,Normal,Normal,0.9696568250656128,True
+758_N.PNG,Normal,Normal,0.9317331314086914,True
+759_N.PNG,Normal,Normal,0.8924500942230225,True
+75_A.PNG,AMD,Normal,0.3786836266517639,False
+760_N.PNG,Normal,Normal,0.8765391111373901,True
+761_N.PNG,Normal,Normal,0.9519333839416504,True
+762_N.PNG,Normal,Normal,0.9458385705947876,True
+763_N.PNG,Normal,Glaucoma,0.8847496509552002,False
+764_N.PNG,Normal,Normal,0.9343302249908447,True
+765_N.PNG,Normal,Normal,0.9875469207763672,True
+766_N.PNG,Normal,Normal,0.9835892915725708,True
+767_N.PNG,Normal,Normal,0.98447185754776,True
+768_N.PNG,Normal,Normal,0.9819263219833374,True
+769_N.PNG,Normal,Normal,0.9469256401062012,True
+76_A.PNG,AMD,AMD,0.9653962850570679,True
+770_N.PNG,Normal,Normal,0.8378170728683472,True
+771_N.PNG,Normal,Normal,0.9180042743682861,True
+772_N.PNG,Normal,Normal,0.8817260265350342,True
+773_N.PNG,Normal,Normal,0.9865910410881042,True
+774_N.PNG,Normal,Normal,0.9914769530296326,True
+775_N.PNG,Normal,Normal,0.9904459118843079,True
+776_N.PNG,Normal,Normal,0.9906191825866699,True
+777_N.PNG,Normal,Normal,0.9914535284042358,True
+778_N.PNG,Normal,Normal,0.9806092977523804,True
+779_N.PNG,Normal,Normal,0.9648959636688232,True
+77_A.PNG,AMD,AMD,0.9449092149734497,True
+780_N.PNG,Normal,Normal,0.73024982213974,True
+781_N.PNG,Normal,Normal,0.39251816272735596,True
+782_N.PNG,Normal,Normal,0.9160662293434143,True
+783_N.PNG,Normal,Glaucoma,0.8362575769424438,False
+784_N.PNG,Normal,Normal,0.764642596244812,True
+785_N.PNG,Normal,Normal,0.9813036918640137,True
+786_N.PNG,Normal,Normal,0.9808014631271362,True
+787_N.PNG,Normal,Normal,0.9902184009552002,True
+788_N.PNG,Normal,Normal,0.9897423386573792,True
+789_N.PNG,Normal,Normal,0.9787107110023499,True
+78_A.PNG,AMD,AMD,0.5885698199272156,True
+790_N.PNG,Normal,Normal,0.9721607565879822,True
+791_N.PNG,Normal,Normal,0.9909955263137817,True
+792_N.PNG,Normal,Normal,0.9824352264404297,True
+793_N.PNG,Normal,Normal,0.776923656463623,True
+794_N.PNG,Normal,Normal,0.8996713757514954,True
+795_N.PNG,Normal,Normal,0.9752963781356812,True
+796_N.PNG,Normal,Normal,0.9305180311203003,True
+797_N.PNG,Normal,Normal,0.9377965927124023,True
+798_N.PNG,Normal,Normal,0.9123265743255615,True
+799_N.PNG,Normal,Normal,0.9751654267311096,True
+79_A.PNG,AMD,AMD,0.5838955640792847,True
+7_A.PNG,AMD,AMD,0.8596137166023254,True
+800_N.PNG,Normal,Normal,0.9854254722595215,True
+80_A.PNG,AMD,AMD,0.97389817237854,True
+81_A.PNG,AMD,AMD,0.9478863477706909,True
+82_A.PNG,AMD,AMD,0.9731279611587524,True
+83_A.PNG,AMD,AMD,0.9460655450820923,True
+84_A.PNG,AMD,AMD,0.8839093446731567,True
+85_A.PNG,AMD,AMD,0.9151767492294312,True
+86_A.PNG,AMD,AMD,0.9776976108551025,True
+87_A.PNG,AMD,AMD,0.9120134711265564,True
+88_A.PNG,AMD,AMD,0.9174696207046509,True
+89_A.PNG,AMD,AMD,0.7815622687339783,True
+8_A.PNG,AMD,AMD,0.9739750623703003,True
+90_A.PNG,AMD,AMD,0.9234223961830139,True
+91_A.PNG,AMD,AMD,0.6724220514297485,True
+92_A.PNG,AMD,AMD,0.8696670532226562,True
+93_A.PNG,AMD,AMD,0.9302856922149658,True
+94_A.PNG,AMD,AMD,0.7317109704017639,True
+95_A.PNG,AMD,AMD,0.910455584526062,True
+96_A.PNG,AMD,AMD,0.8926407098770142,True
+97_A.PNG,AMD,AMD,0.8800928592681885,True
+98_A.PNG,AMD,AMD,0.6319941878318787,True
+99_A.PNG,AMD,AMD,0.5317092537879944,True
+9_A.PNG,AMD,AMD,0.663203239440918,True

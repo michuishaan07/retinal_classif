@@ -1,0 +1,12 @@
+.env/
+__pycache__/
+*.pyc
+*.keras
+*.h5
+*.pkl
+*.db
+.DS_Store
+.gradio/
+Retina_Images/
+final_models/
+retinal_clinic.db
